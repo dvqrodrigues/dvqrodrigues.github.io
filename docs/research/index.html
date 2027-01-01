@@ -1,5 +1,28 @@
 <!doctype html>
-<html lang="en"><head>
+<html lang="en"><style>
+  .research-page .hero .intro.research-overview {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2.5rem;
+    align-items: start;
+    width: 100%;
+    max-width: none;
+  }
+
+  .research-page .hero .intro.research-overview > p {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    line-height: 1.7;
+  }
+
+  @media (max-width: 768px) {
+    .research-page .hero .intro.research-overview {
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+  }
+</style><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Research | MCSS Group · UTEP</title><meta name="description" content="We design microwave sensors and use the echoes they collect to measure motion, from a pulse at the ear to the sway of a traffic signal.">
 <link rel="stylesheet" href="../site.css"><link rel="icon" href="../mark.svg"><script defer src="../site.js"></script><link rel="stylesheet" href="./research.css"><script defer src="./research.js"></script></head>
@@ -7,16 +30,48 @@
 <nav class="wrap" aria-label="Main"><a class="brand" href="../" aria-label="MCSS Group home">MCSS Group <i>UTEP</i></a>
 <button type="button" id="toggle" aria-expanded="false" aria-controls="menu">Menu</button>
 <div id="menu"><details class="nav-research nav-dropdown"><summary aria-current="true">Research</summary><div class="research-dropdown"><a href="../research/" aria-current="page">Research Areas</a><a href="../publications/">Publications</a><a href="../patents/">Patents</a><a href="../people/">People</a></div></details><details class="nav-teaching nav-dropdown"><summary>Teaching</summary><div class="research-dropdown"><a href="../teaching/">Courses Taught</a><a href="../teaching/capstone/">Capstone Project Mentorship</a></div></details><a href="../group-leader/">Group Leader</a><a href="../join/">Join Us</a></div></nav>
-<main id="main"><header class="hero "><canvas aria-hidden="true" data-variant="1"></canvas><div class="wrap"><div class="over">Microwave Circuits &amp; Sensing Systems Group</div><h1>Research</h1><div class="intro"><p>          Our research focuses on the design and characterization
-          of microwave, millimeter-wave, and sub-terahertz circuits
-          and systems, along with advanced signal processing
-          techniques for wireless sensing and communication applications.
-          Biomedical sensing is the primary driving force behind
-          our research, with particular emphasis on contact-free
-          cardiovascular and physiological monitoring, wearable radar
-          technologies, and the high-sensitivity detection and
-          characterization of subtle physiological motions and
-          vibrations across the human body.</p></div></div></header>
+<main id="main"><header class="hero">
+
+  <canvas aria-hidden="true" data-variant="1"></canvas>
+
+  <div class="wrap">
+
+    <div class="over">
+      Microwave Circuits &amp; Sensing Systems Group
+    </div>
+
+    <h1>Research</h1>
+
+    <div class="intro research-overview">
+
+      <p>
+        Our research focuses on the design and characterization of
+        microwave, millimeter-wave, and sub-terahertz circuits and
+        systems, along with advanced signal processing techniques for
+        wireless sensing and communication applications. Biomedical
+        sensing is the primary driving force behind our research, with
+        particular emphasis on contact-free cardiovascular and
+        physiological monitoring, wearable radar technologies, and
+        the high-sensitivity detection and characterization of subtle
+        physiological motions and vibrations across the human body.
+      </p>
+
+      <p>
+        Our research also encompasses multi-person sensing for smart
+        home applications, microwave circuit design, implantable
+        antennas for biomedical telemetry, radar-based technologies
+        for smart mobility, and structural health monitoring.
+        Additional research interests include reconfigurable
+        intelligent surfaces, integrated sensing and communications
+        (ISAC), fluid motion sensing, and the application of artificial
+        intelligence to the interpretation of radar signatures.
+      </p>
+
+    </div>
+
+  </div>
+
+</header>
 <div class="topics-border"><div class="wrap topics-shell"><div class="topic-links" aria-label="Research areas"><a id="tab-health" href="#health">Contact-Free Cardiovascular and Physiological Monitoring</a>
 <a id="tab-motion" href="#motion">Multi-Person Radar Sensing</a>
 <a id="tab-circuits" href="#circuits">Microwave Circuits and Implantable Antennas</a>
